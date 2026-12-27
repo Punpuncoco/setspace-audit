@@ -29,7 +29,7 @@ $$\widetilde\Gamma^\mu_{\nu\rho}-\Gamma^\mu_{\nu\rho}=\delta^\mu_\nu\partial_\rh
 
 Indeed, differentiate g̃_{νρ}=Ω²g_{νρ}, use g̃^{μν}=Ω⁻²g^{μν}, and cancel the common factor Ω² in the three metric derivatives. Let k be tangent to an affinely parametrized g-null geodesic. Contracting the connection difference twice with k gives
 
-$$\widetilde\nabla_k k=\nabla_k k+2k(f)k-g(k,k)\operatorname{grad}_g f=2k(f)k.$$
+$$\widetilde\nabla_k k=\nabla_k k+2k(f)k-g(k,k)\mathrm{grad}_g f=2k(f)k.$$
 
 The acceleration is parallel to k, so the curve is a g̃-geodesic after reparametrization. Explicitly set k̃=Ω⁻²k. Then
 
@@ -61,11 +61,11 @@ This is not an approximation, a finite sample, or a failure of a numerical recon
 
 On an oriented four-dimensional Lorentzian manifold, a source-free electromagnetic field strength is a differential two-form F satisfying
 
-$$dF=0,\qquad d(*_gF)=0.$$
+$$dF=0,\qquad d(\star_gF)=0.$$
 
 For any p-forms α,β, the Hodge star is defined by α∧*β = ⟨α,β⟩_g vol_g. Under g̃=Ω²g, the inner product on p-forms scales by Ω⁻²ᵖ, and the volume form scales by Ωⁿ. Consequently
 
-$$*_{\tilde g}|_{\Lambda^p}=\Omega^{n-2p}*_g|_{\Lambda^p}.$$
+$$\star_{\tilde g}|_{\Lambda^p}=\Omega^{n-2p}\star_g|_{\Lambda^p}.$$
 
 In n=4, p=2, the exponent is zero. The differential operator d is metric-independent. Therefore both Maxwell equations are identical for g and g̃, and their solution spaces as sets of two-forms on M are equal, not merely isomorphic. ∎
 
@@ -93,11 +93,11 @@ The limitation is essential: global data can distinguish the examples, e.g. ligh
 
 To address the objection that fixed-background Maxwell ignores dynamics, take the coupled classical source-free Einstein–Maxwell system, with zero cosmological constant:
 
-$$G_{\mu\nu}=8\pi G T^{EM}_{\mu\nu},\qquad dF=d(*F)=0.$$
+$$G_{\mu\nu}=8\pi G T^{EM}_{\mu\nu},\qquad dF=d(\star F)=0.$$
 
 Set F=0, so T^{EM}=0. On R⁴ compare the flat metric in null coordinates with the Brinkmann plane-wave metric
 
-$$ds^2=-2du\,dv+dx^2+dy^2+Q(x,y)du^2,\qquad Q=A(x^2-y^2),\quad A\ne0.$$
+$$ds^2=-2du\;dv+dx^2+dy^2+Q(x,y)du^2,\qquad Q=A(x^2-y^2),\quad A\ne0.$$
 
 The flat case is Q=0. The inverse metric has g^{uv}=−1, g^{vv}=−Q, g^{uu}=0 and transverse identity. The only potentially nonzero Christoffels (up to lower-index symmetry) are Γⁱᵤᵤ=−∂ᵢQ/2 and Γᵛᵤᵢ=−∂ᵢQ/2 for i=x,y. In the Riemann sign convention R^ρ_{σμν}=∂μΓ^ρ_{νσ}−∂νΓ^ρ_{μσ}+Γ^ρ_{μλ}Γ^λ_{νσ}−Γ^ρ_{νλ}Γ^λ_{μσ}, substitution gives R_{uiuj}=−∂ᵢ∂ⱼQ/2, up to Riemann symmetries, and the only potentially nonzero Ricci component is Rᵤᵤ=−(Qₓₓ+Qᵧᵧ)/2. For the proposed Q,
 
